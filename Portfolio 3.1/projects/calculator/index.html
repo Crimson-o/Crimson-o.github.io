@@ -1,0 +1,27 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scientific calculator</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<a href="../../index.html" target="_top">Back to portfolio</a>
+  <div class="screen">
+    <div id="history"></div>
+    <input id="display" aria-label="Expression" placeholder="0" inputmode="none">
+  </div>
+  <button id="mode">Degrees</button>
+  <div id="keys"></div>
+  <section>
+    <h2>Algebra and calculus</h2>
+    <label>f(x) <input id="fx" value="x^2-4"></label>
+    <label>From <input id="a" type="number" value="-10"></label>
+    <label>To <input id="b" type="number" value="10"></label>
+    <div class="tools"><button id="plot">Graph</button><button id="solve">Solve f(x)=0</button><button id="slope">Slope at “From”</button><button id="area">Integrate</button></div>
+    <p id="answer" aria-live="polite">Calculus uses radians.</p>
+    <canvas id="graph" width="360" height="240"></canvas>
+  </section>
+</main>
+<script>if (self !== top) document.querySelector("main>a").hidden = true;</script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+<script src="calculus.js"></script>

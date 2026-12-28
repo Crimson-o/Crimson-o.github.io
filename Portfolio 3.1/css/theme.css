@@ -1,0 +1,24 @@
+/* Dark mode */
+
+.dark body {
+  background: #190b0f;
+  color: #fbeef0;
+}
+
+.dark dialog {
+  background: #241015;
+  color: #fbeef0;
+}
+
+.dark .stats {
+  border-color: #fbeef0;
+}
+
+.dark .stats b {
+  color: #ff6b81;
+}
+
+.dark .filters [aria-pressed=true] {
+  background: #fbeef0;
+  color: var(--ink);
+}

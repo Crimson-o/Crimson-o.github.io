@@ -1,0 +1,158 @@
+/* Project cards, about and footer */
+
+.win {
+  display: block;
+  width: 100%;
+  border: 2px solid var(--ink);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #12060a;
+  box-shadow: 10px 10px 0 var(--red);
+  text-align: left;
+}
+
+.win::before {
+  content: "● ● ●";
+  display: block;
+  padding: 4px 12px;
+  background: #2a1118;
+  color: #ff6b81;
+  font-size: .7rem;
+  letter-spacing: 3px;
+}
+
+.win img,.win code {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  object-position: top;
+}
+
+.win code {
+  padding: 14px;
+  font: 12px/1.6 Consolas,monospace;
+  color: #ffd7de;
+  white-space: pre;
+  overflow: hidden;
+}
+
+.filters {
+  margin-bottom: 28px;
+}
+
+.filters .btn[aria-pressed=true] {
+  background: var(--ink);
+  color: #fff;
+  box-shadow: 5px 5px 0 var(--red);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(min(290px,100%),1fr));
+  gap: 48px 30px;
+}
+
+button.win {
+  cursor: zoom-in;
+  transition: transform .25s,box-shadow .25s;
+}
+
+button.win:hover {
+  transform: translate(-4px,-4px) rotate(-.7deg);
+  box-shadow: 15px 15px 0 var(--red);
+}
+
+.tag {
+  display: inline-block;
+  font-size: .8rem;
+  font-weight: 600;
+  background: var(--sun);
+  border: 1.5px solid var(--ink);
+  padding: 1px 9px;
+}
+
+.card p {
+  margin: 10px 0 14px;
+}
+
+.about {
+  max-width: 640px;
+  font-size: 1.3rem;
+  margin-bottom: 40px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  border-block: 3px solid var(--ink);
+}
+
+.stats div {
+  padding: 18px 8px;
+}
+
+.stats b {
+  display: block;
+  font: 800 clamp(3.5rem,10vw,7rem)/1 var(--big);
+  color: var(--red);
+}
+
+footer {
+  background: var(--sun);
+}
+
+footer p {
+  margin-top: 36px;
+}
+
+.toolbox {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 26px;
+}
+
+.tool {
+  position: relative;
+  overflow: hidden;
+  padding: 28px;
+  border: 2px solid #17060a;
+  border-radius: 18px;
+  color: #17060a;
+  box-shadow: 8px 8px 0 #17060a;
+  transition: transform .25s;
+}
+
+.tool:hover {
+  transform: translateY(-6px) rotate(-1deg);
+}
+
+.tool b {
+  position: absolute;
+  right: -6px;
+  top: -24px;
+  font: 800 9rem/1 var(--big);
+  opacity: .15;
+}
+
+.tool h3 {
+  margin: 0 0 10px;
+}
+
+.tool span {
+  display: block;
+  margin-top: 18px;
+  font-weight: 600;
+}
+
+.js {
+  background: linear-gradient(135deg,#ffe27a,#ffb703);
+}
+
+.py {
+  background: linear-gradient(135deg,#b8ddff,#5aa2ff);
+}
+
+.jv {
+  background: linear-gradient(135deg,#ffc2b3,#ff6b4a);
+}

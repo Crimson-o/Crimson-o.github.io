@@ -1,0 +1,47 @@
+/* Screen sizes and reduced motion */
+
+@media(max-width:800px) {
+  .hero,.feature {
+    grid-template-columns: 1fr;
+  }
+  .fan {
+    height: 250px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  * {
+    animation: none!important;
+    transition: none!important;
+  }
+  .reveal {
+    opacity: 1;
+    translate: none;
+  }
+}
+
+@media(max-width:600px) {
+  .topbar {
+    gap: 10px;
+    font-size: .8rem;
+    padding-inline: 12px;
+  }
+  .topbar b {
+    display: none;
+  }
+  .win iframe {
+    height: 540px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  h1 b {
+    animation: none;
+  }
+}
+
+@media(max-width:800px) {
+  .arcade {
+    grid-template-columns: 1fr;
+  }
+}

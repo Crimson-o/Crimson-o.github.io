@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;padding:28px 16px;color:#fbeef0;font-family:'Segoe UI',system-ui,sans-serif;background:radial-gradient(circle at 10% 0,#b0102f,transparent 45%),radial-gradient(circle at 100% 100%,#3b1d6e,transparent 45%),#140609}
+main{max-width:640px;margin:auto}h1{font-size:2.6rem;margin:8px 0 18px}a{color:#ffd23f}
+.card{background:#ffffff12;border:1px solid #ffffff26;border-radius:20px;padding:20px;margin-bottom:16px;box-shadow:0 20px 50px #0007}
+input,select,button{font:inherit;padding:10px 14px;border-radius:12px;border:1px solid #ffffff22;background:#ffffff17;color:inherit}
+option{color:#000}
+button{background:linear-gradient(135deg,#ff4d6d,#b0102f);border:0;font-weight:600;cursor:pointer;transition:.15s}
+button:hover{transform:translateY(-2px);box-shadow:0 8px 20px #ff4d6d66}
+.row{display:flex;flex-wrap:wrap;gap:8px}ul{list-style:none;padding:0}
+li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid #ffffff1c}
+.big{font-size:2.6rem;font-weight:800;margin:0}canvas,svg{display:block;margin:auto;max-width:100%}

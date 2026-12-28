@@ -1,0 +1,60 @@
+/* Variables, reset and typography */
+
+:root {
+  --red: #b0102f;
+  --ink: #17060a;
+  --paper: #fbf2f1;
+  --sun: #ffd23f;
+  --big: 'Big Shoulders Display','Arial Narrow',Impact,sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.6 'Instrument Sans',system-ui,sans-serif;
+  overflow-x: hidden;
+}
+
+h1,h2,h3 {
+  font-family: var(--big);
+  line-height: .95;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: clamp(3rem,8vw,6rem);
+  margin-bottom: 28px;
+}
+
+h3 {
+  font-size: 2rem;
+  margin: 22px 0 6px;
+}
+
+a {
+  color: inherit;
+}
+
+header,section,footer {
+  padding: 72px max(22px,6vw);
+}
+
+h1 {
+  white-space: nowrap;
+  margin-top: 32px;
+}
+
+section {
+  scroll-margin-top: 40px;
+}

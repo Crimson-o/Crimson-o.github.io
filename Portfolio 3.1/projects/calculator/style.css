@@ -1,0 +1,13 @@
+@import "../app.css";
+main{max-width:420px;padding:18px;background:#23080ee6;border:1px solid #ffffff22;border-radius:26px}
+.screen{background:#0b0204;border-radius:16px;padding:14px;text-align:right}
+#history{min-height:1.5em;color:#c79aa2}
+#display{width:100%;background:none;border:0;font-size:2.2rem;text-align:right}
+#mode{margin:12px 0}
+#keys{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+#keys button{padding:11px 0;background:#45171f}
+#keys .op{background:linear-gradient(#ff4d6d,#a50f2d)}
+#keys .eq{background:#ffd23f;color:#17060a}
+label{display:flex;gap:8px;margin:8px 0;align-items:center}label input{flex:1;min-width:0}
+canvas{width:100%;background:#0b0204;border-radius:14px}.tools{display:flex;flex-wrap:wrap;gap:6px}
+@media(min-width:860px){main{max-width:820px;display:grid;grid-template-columns:1fr 1fr;gap:0 24px;align-content:start}main>a,.screen,#mode,#keys{grid-column:1}section{grid-column:2;grid-row:1/span 4}#mode{justify-self:start}}

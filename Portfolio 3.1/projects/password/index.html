@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Password maker</title>
+<link rel="stylesheet" href="../app.css">
+<main>
+<a href="../../index.html" target="_top">Back to portfolio</a>
+<h1>Password maker</h1>
+<div class="card">
+  <p class="big" id="output" style="word-break:break-all" aria-live="polite"></p>
+  <p><label>Length <input id="length" type="range" min="8" max="40" value="16"> <b id="size"></b></label></p>
+  <p><label><input id="symbols" type="checkbox" checked> Include symbols</label></p>
+  <div class="row"><button id="make">New password</button><button id="copy">Copy</button></div>
+  <p id="note" aria-live="polite">Made on your device. Nothing is sent or saved.</p>
+</div>
+</main>
+<script>if (self !== top) document.querySelector("main>a").hidden = true;</script>
+<script src="app.js"></script>

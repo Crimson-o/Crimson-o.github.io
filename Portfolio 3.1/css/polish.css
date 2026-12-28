@@ -1,0 +1,42 @@
+/* Finishing touches */
+::selection { background: var(--sun); color: var(--ink); }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
+html { scrollbar-color: var(--red) var(--paper); }
+
+/* Light that follows the mouse in the dark sections */
+.feature { background-image: radial-gradient(520px at var(--mx, 80%) var(--my, 20%), #b0102f55, transparent 70%); }
+.arcade {
+  background-color: var(--ink);
+  background-image: radial-gradient(420px at var(--mx, 20%) var(--my, 30%), #ff4d6d33, transparent 70%),
+    radial-gradient(circle at 75% 50%, #3b1d6e, transparent 65%);
+}
+
+/* Colour ring around a hovered preview */
+@property --angle { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+button.win:hover {
+  border: 2px solid transparent;
+  background: linear-gradient(#12060a, #12060a) padding-box,
+    conic-gradient(from var(--angle), #ff4d6d, #ffd23f, #5aa2ff, #ff4d6d) border-box;
+  animation: orbit 2.5s linear infinite;
+}
+@keyframes orbit { to { --angle: 360deg; } }
+
+.grid .card:nth-child(3n+2) { transition-delay: .08s; }
+.grid .card:nth-child(3n) { transition-delay: .16s; }
+
+/* Headings wipe in while scrolling, where the browser supports it */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    section h2 { animation: wipe linear both; animation-timeline: view(); animation-range: entry 0% cover 28%; }
+  }
+}
+@keyframes wipe { from { clip-path: inset(-10% 100% -10% 0); } to { clip-path: inset(-10% -5% -10% 0); } }
+
+/* Theme change spreads out from the click */
+::view-transition-old(root) { animation: none; }
+::view-transition-new(root) { animation: spread .6s ease-out; }
+@keyframes spread {
+  from { clip-path: circle(0 at var(--x, 90%) var(--y, 0)); }
+  to { clip-path: circle(160% at var(--x, 90%) var(--y, 0)); }
+}
+@media (prefers-reduced-motion: reduce) { ::view-transition-new(root) { animation: none; } }

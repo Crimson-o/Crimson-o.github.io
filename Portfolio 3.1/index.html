@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crimson</title>
+<link rel="icon" href="assets/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/work.css">
+<link rel="stylesheet" href="css/showcase.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/polish.css">
+<link rel="stylesheet" href="css/sections.css">
+</head>
+<body>
+<div class="topbar"><b>Crimson</b><a href="#play">Play</a><a href="#arcade">Arcade</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a><button class="theme"></button><i></i></div>
+<header id="top"><canvas id="sky" aria-hidden="true"></canvas>
+<nav><b>Crimson</b><div><a href="#play">Play</a><a href="#arcade">Arcade</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a> <button class="theme"></button><button class="find">Search</button><span class="swatches"><button style="--c:#b0102f" data-name="Crimson" aria-label="Crimson accent" title="Crimson"></button><button style="--c:#5b21b6" data-name="violet" aria-label="violet accent" title="violet"></button><button style="--c:#0b5394" data-name="ocean" aria-label="ocean accent" title="ocean"></button><button style="--c:#0f6b4a" data-name="forest" aria-label="forest accent" title="forest"></button></span></div></nav>
+<h1><span>Crimson</span></h1>
+<div class="hero">
+<div><p>I’m 16, still in school, and I like making apps and games.</p><a class="btn fill" href="#play">Try the apps</a><a class="btn" href="#work">See my work</a></div>
+<div class="fan" aria-hidden="true"><img src="assets/shots/snake.png" alt=""><img src="assets/shots/money.png" alt=""><img src="assets/shots/board.png" alt=""></div>
+</div>
+</header>
+<div class="band" aria-hidden="true"><div><span>Flow board / Scientific calculator / Neon Snake / Money map / 2048 / Focus ring / Typing trainer / Habit streaks / Grade dashboard / Password maker / </span><span>Flow board / Scientific calculator / Neon Snake / Money map / 2048 / Focus ring / Typing trainer / Habit streaks / Grade dashboard / Password maker / </span></div></div>
+<section class="feature" id="play"><h2>Play with it</h2><div class="tabs"><button class="btn" aria-pressed="true" data-app="board" data-text="Drag tasks from “To do” to “Done”.">Flow board</button><button class="btn" aria-pressed="false" data-app="calculator" data-text="Try sin(30) or 5!, or solve x^2-4.">Calculator</button><button class="btn" aria-pressed="false" data-app="money" data-text="Add an expense and watch the ring change.">Money map</button><button class="btn" aria-pressed="false" data-app="focus" data-text="Set the minutes and press Start.">Focus ring</button><button class="btn" aria-pressed="false" data-app="habits" data-text="Add a habit and mark it done.">Habit streaks</button><button class="btn" aria-pressed="false" data-app="password" data-text="Pick a length and copy a password.">Password maker</button></div>
+<p><span id="apptext" aria-live="polite">Drag tasks from “To do” to “Done”.</span> <a id="full" href="projects/board/index.html">Open full screen</a></p>
+<div class="win"><iframe id="stage" src="projects/board/index.html" title="Live app preview"></iframe></div></section>
+<section class="arcade" id="arcade"><div><h2>Arcade</h2><p>Neon Snake in the browser. Steer with arrows or WASD, pause with Space, or swipe on a phone.</p>
+<div class="score">Score <b id="score">0</b>Best <b id="best">0</b></div><button class="btn fill" id="start">Play</button>
+<div class="pad" role="group" aria-label="Steer"><button data-key="ArrowLeft" aria-label="Left">←</button><button data-key="ArrowUp" aria-label="Up">↑</button><button data-key="ArrowDown" aria-label="Down">↓</button><button data-key="ArrowRight" aria-label="Right">→</button></div></div>
+<canvas id="snake" width="480" height="480" tabindex="0" aria-label="Snake game"></canvas></section>
+<section id="work"><h2>More work</h2><div class="filters"><button class="btn" aria-pressed="true">All</button><button class="btn" aria-pressed="false">JavaScript</button><button class="btn" aria-pressed="false">Java</button><button class="btn" aria-pressed="false">Python</button></div><div class="grid">
+<article class="card" data-lang="JavaScript"><button class="win" aria-label="Preview Scientific calculator"><img src="assets/shots/calculator.png" alt=""></button><h3>Scientific calculator</h3><span class="tag">JavaScript</span><p>Everyday sums, trig, graphs and a simple f(x) solver.</p><a class="btn fill" href="projects/calculator/index.html">Open app</a><a href="projects/calculator/engine.js">View code</a></article>
+<article class="card" data-lang="Java"><button class="win" aria-label="Preview Neon Snake"><img src="assets/shots/snake.png" alt=""></button><h3>Neon Snake</h3><span class="tag">Java</span><p>Snake, but it glows and speeds up.</p><a href="projects/snake/NeonSnake.java">View code</a></article>
+<article class="card" data-lang="JavaScript"><button class="win" aria-label="Preview Money map"><img src="assets/shots/money.png" alt=""></button><h3>Money map</h3><span class="tag">JavaScript</span><p>Type in what you spent and see where it went.</p><a class="btn fill" href="projects/money/index.html">Open app</a><a href="projects/money/app.js">View code</a></article>
+<article class="card" data-lang="Java"><button class="win" aria-label="Preview 2048"><img src="assets/shots/2048.png" alt=""></button><h3>2048</h3><span class="tag">Java</span><p>The sliding number puzzle.</p><a href="projects/2048/Game2048.java">View code</a></article>
+<article class="card" data-lang="JavaScript"><button class="win" aria-label="Preview Focus ring"><img src="assets/shots/focus.png" alt=""></button><h3>Focus ring</h3><span class="tag">JavaScript</span><p>A countdown timer for study sessions.</p><a class="btn fill" href="projects/focus/index.html">Open app</a><a href="projects/focus/app.js">View code</a></article>
+<article class="card" data-lang="Python"><button class="win" aria-label="Preview Typing trainer"><code>def check(self):
+    text = self.typed.get()
+    if not text or self.done:
+        return
+    self.began = self.began or time.monotonic()
+    self.target.tag_remove(&quot;good&quot;, &quot;1.0&quot;, &quot;end&quot;)
+    self.target.tag_remove(&quot;bad&quot;, &quot;1.0&quot;, &quot;end&quot;)
+    correct = 0
+    for i, (typed, wanted) in enumerate(zip(text, self.line)):
+        correct += typed == wanted
+        self.target.tag_add(&quot;good&quot; if typed == wanted else &quot;bad&quot;, f&quot;1.{i}&quot;)
+    wpm = round(correct / 5 / (max(time.monotonic() - self.began, 1) / 60))
+    self.stats[&quot;WPM&quot;].config(text=wpm)
+    self.stats[&quot;Accuracy&quot;].config(text=f&quot;{correct / len(text):.0%}&quot;)</code></button><h3>Typing trainer</h3><span class="tag">Python</span><p>Shows your words per minute while you type.</p><a href="projects/typing/trainer.py">View code</a></article>
+<article class="card" data-lang="JavaScript"><button class="win" aria-label="Preview Habit streaks"><img src="assets/shots/habits.png" alt=""></button><h3>Habit streaks</h3><span class="tag">JavaScript</span><p>Tick off habits and keep a streak going.</p><a class="btn fill" href="projects/habits/index.html">Open app</a><a href="projects/habits/app.js">View code</a></article>
+<article class="card" data-lang="Python"><button class="win" aria-label="Preview Grade dashboard"><code>def draw(self):
+    data = self.db.execute(&quot;SELECT subject, 100.0 * SUM(score) / SUM(total) FROM marks GROUP BY subject&quot;).fetchall()
+    self.chart.delete(&quot;all&quot;)
+    if not data:
+        self.summary.config(text=&quot;Add a mark to see your averages.&quot;)
+        return
+    best = max(data, key=lambda r: r[1])
+    weak = min(data, key=lambda r: r[1])
+    self.summary.config(text=f&quot;Strongest: {best[0]} ({best[1]:.0f}%)    Needs work: {weak[0]} ({weak[1]:.0f}%)&quot;)
+    shown = self.chart.winfo_width()
+    width = (shown if shown &gt; 1 else 800) / len(data)
+    for i, (subject, percent) in enumerate(data):
+        x, top = i * width, 195 - percent * 1.6
+        self.chart.create_rectangle(x + width * 0.25, top, x + width * 0.75, 195, fill=ACCENT, width=0)</code></button><h3>Grade dashboard</h3><span class="tag">Python</span><p>Saves marks and shows your average in each subject.</p><a href="projects/grades/grades.py">View code</a></article>
+<article class="card" data-lang="JavaScript"><button class="win" aria-label="Preview Password maker"><img src="assets/shots/password.png" alt=""></button><h3>Password maker</h3><span class="tag">JavaScript</span><p>Makes random passwords in the browser.</p><a class="btn fill" href="projects/password/index.html">Open app</a><a href="projects/password/app.js">View code</a></article>
+</div></section>
+<section id="screens"><h2>Screens</h2><div class="rail" tabindex="0" aria-label="Project screenshots"><figure><img src="assets/shots/board.png" alt="Screenshot of Flow board"><figcaption>Flow board</figcaption></figure><figure><img src="assets/shots/calculator.png" alt="Screenshot of Calculator"><figcaption>Calculator</figcaption></figure><figure><img src="assets/shots/money.png" alt="Screenshot of Money map"><figcaption>Money map</figcaption></figure><figure><img src="assets/shots/snake.png" alt="Screenshot of Neon Snake"><figcaption>Neon Snake</figcaption></figure><figure><img src="assets/shots/focus.png" alt="Screenshot of Focus ring"><figcaption>Focus ring</figcaption></figure><figure><img src="assets/shots/2048.png" alt="Screenshot of 2048"><figcaption>2048</figcaption></figure><figure><img src="assets/shots/habits.png" alt="Screenshot of Habit streaks"><figcaption>Habit streaks</figcaption></figure><figure><img src="assets/shots/password.png" alt="Screenshot of Password maker"><figcaption>Password maker</figcaption></figure></div><div class="railctl"><button class="btn" data-dir="-1">Previous</button><button class="btn" data-dir="1">Next</button><i class="railbar"><b></b></i></div></section>
+<section id="toolbox"><h2>Toolbox</h2><p>Pick a tool to see which projects use it.</p><div class="chips"><button class="btn" aria-pressed="false">Canvas</button><button class="btn" aria-pressed="false">SVG</button><button class="btn" aria-pressed="false">Local storage</button><button class="btn" aria-pressed="false">Web Crypto</button><button class="btn" aria-pressed="false">Drag and drop</button><button class="btn" aria-pressed="false">Own parser</button><button class="btn" aria-pressed="false">Tkinter</button><button class="btn" aria-pressed="false">SQLite</button><button class="btn" aria-pressed="false">Swing</button></div><ul class="uses"><li data-tools="Drag and drop,Local storage">Flow board</li><li data-tools="Canvas,Own parser">Scientific calculator</li><li data-tools="Canvas,Local storage">Money map</li><li data-tools="SVG,Local storage">Focus ring</li><li data-tools="Local storage">Habit streaks</li><li data-tools="Web Crypto">Password maker</li><li data-tools="Swing">Neon Snake</li><li data-tools="Swing">2048</li><li data-tools="Tkinter">Typing trainer</li><li data-tools="Tkinter,SQLite">Grade dashboard</li></ul></section>
+<section id="code"><h2>Under the hood</h2><p>Real pieces of code from these projects.</p><div class="editor"><div class="etabs"><button aria-pressed="true">engine.js</button><button aria-pressed="false">NeonSnake.java</button><button aria-pressed="false">trainer.py</button><button aria-pressed="false">board.js</button></div><pre><span class="k">function</span> factorial(n) {
+  <span class="k">if</span> (!Number.isInteger(n) || n &lt; <span class="n">0</span> || n &gt; <span class="n">170</span>) throw <span class="k">new</span> Error(<span class="s">"Bad factorial"</span>);
+  <span class="k">let</span> result = <span class="n">1</span>;
+  <span class="k">for</span> (<span class="k">let</span> k = <span class="n">2</span>; k &lt;= n; k++) result *= k;
+  <span class="k">return</span> result;
+}
+<span class="k">function</span> primary() {
+  <span class="k">const</span> t = take();
+  <span class="k">if</span> (t === <span class="s">"("</span>) {
+    <span class="k">const</span> value = expression();
+    <span class="k">if</span> (peek() === <span class="s">")"</span>) take();
+    <span class="k">return</span> value;
+  }
+  <span class="k">if</span> (t in functions) <span class="k">return</span> functions[t](primary());
+  <span class="k">if</span> (t === <span class="s">"x"</span> &amp;&amp; x !== null) <span class="k">return</span> x;
+  <span class="k">if</span> (t === <span class="s">"π"</span>) <span class="k">return</span> Math.PI;
+  <span class="k">if</span> (t === <span class="s">"e"</span>) <span class="k">return</span> Math.E;
+  <span class="k">if</span> (/^\.?\d/.test(t || <span class="s">""</span>)) <span class="k">return</span> Number(t);
+  throw <span class="k">new</span> Error(<span class="s">"Bad input"</span>);
+}
+<span class="k">function</span> postfix() {
+  <span class="k">let</span> value = primary();</pre><pre hidden><span class="k">private</span> <span class="k">void</span> step() {
+    <span class="k">if</span> (paused) <span class="k">return</span>;
+    dir = next;
+    Point head = <span class="k">new</span> Point(snake.peekFirst().x + dir.x, snake.peekFirst().y + dir.y);
+    <span class="k">boolean</span> eats = head.equals(food);
+    <span class="k">if</span> (!eats) snake.removeLast();
+    <span class="k">if</span> (head.x &lt; <span class="n">0</span> || head.y &lt; <span class="n">0</span> || head.x &gt;= CELLS || head.y &gt;= CELLS || snake.contains(head)) {
+        over = true;
+        timer.stop();
+    } <span class="k">else</span> {
+        snake.addFirst(head);
+        <span class="k">if</span> (eats) {
+            score++;
+            best = Math.max(best, score);
+            timer.setDelay(Math.max(<span class="n">60</span>, <span class="n">120</span> - score * <span class="n">3</span>));
+            placeFood();
+        }
+    }
+    repaint();
+}
+
+<span class="k">private</span> <span class="k">void</span> glow(Graphics2D g, Point p, Color c) {</pre><pre hidden><span class="k">def</span> check(<span class="k">self</span>):
+    text = <span class="k">self</span>.typed.get()
+    <span class="k">if</span> <span class="k">not</span> text <span class="k">or</span> <span class="k">self</span>.done:
+        <span class="k">return</span>
+    <span class="k">self</span>.began = <span class="k">self</span>.began <span class="k">or</span> time.monotonic()
+    <span class="k">self</span>.target.tag_remove(<span class="s">"good"</span>, <span class="s">"1.0"</span>, <span class="s">"end"</span>)
+    <span class="k">self</span>.target.tag_remove(<span class="s">"bad"</span>, <span class="s">"1.0"</span>, <span class="s">"end"</span>)
+    correct = <span class="n">0</span>
+    <span class="k">for</span> i, (typed, wanted) in enumerate(zip(text, <span class="k">self</span>.line)):
+        correct += typed == wanted
+        <span class="k">self</span>.target.tag_add(<span class="s">"good"</span> <span class="k">if</span> typed == wanted <span class="k">else</span> <span class="s">"bad"</span>, f<span class="s">"1.{i}"</span>)
+    wpm = round(correct / <span class="n">5</span> / (max(time.monotonic() - <span class="k">self</span>.began, <span class="n">1</span>) / <span class="n">60</span>))
+    <span class="k">self</span>.stats[<span class="s">"WPM"</span>].config(text=wpm)
+    <span class="k">self</span>.stats[<span class="s">"Accuracy"</span>].config(text=f<span class="s">"{correct / len(text):.0%}"</span>)
+    <span class="k">if</span> text == <span class="k">self</span>.line:
+        <span class="k">self</span>.done = True
+        <span class="k">self</span>.best = max(<span class="k">self</span>.best, wpm)
+        <span class="k">self</span>.stats[<span class="s">"Best WPM"</span>].config(text=<span class="k">self</span>.best)
+        <span class="k">self</span>.entry.config(state=<span class="s">"disabled"</span>)
+</pre><pre hidden><span class="k">function</span> render() {
+  <span class="k">const</span> query = $(<span class="s">"search"</span>).value.toLowerCase();
+  $(<span class="s">"board"</span>).textContent = <span class="s">""</span>;
+  columns.forEach((name, c) =&gt; {
+    <span class="k">const</span> box = el(<span class="s">"section"</span>);
+    box.className = <span class="s">"card column"</span>;
+    <span class="k">const</span> shown = tasks.filter(t =&gt; t.column === c &amp;&amp; t.title.toLowerCase().includes(query));
+    box.append(el(<span class="s">"h2"</span>, <span class="s">`${name} (${shown.length})`</span>));
+    box.ondragover = (e) =&gt; { e.preventDefault(); box.classList.add(<span class="s">"over"</span>); };
+    box.ondragleave = () =&gt; box.classList.remove(<span class="s">"over"</span>);
+    box.ondrop = (e) =&gt; {
+      e.preventDefault();
+      <span class="k">const</span> task = tasks.find(t =&gt; t.id === e.dataTransfer.getData(<span class="s">"text/plain"</span>));
+      <span class="k">if</span> (task) move(task, c);
+    };
+    <span class="k">for</span> (<span class="k">const</span> t of shown) {
+      <span class="k">const</span> card = el(<span class="s">"article"</span>), row = el(<span class="s">"div"</span>);
+      card.className = <span class="s">"task"</span>;
+      card.draggable = true;
+      card.style.borderColor = colors[t.priority];
+      card.ondragstart = (e) =&gt; e.dataTransfer.setData(<span class="s">"text/plain"</span>, t.id);
+      row.className = <span class="s">"row"</span>;</pre></div></section>
+<section id="terminal"><h2>Terminal</h2><p>Prefer typing? Try <b>help</b>, then press Enter.</p><div class="term"><pre id="out" aria-live="polite"></pre><form id="cmd"><label for="line">$</label><input id="line" autocomplete="off" spellcheck="false" autocapitalize="off"></form></div></section>
+<section id="about"><h2>About me</h2><p class="about">I like making things I can actually use, or at least play for five minutes. I want to get better at reading code and fixing bugs without guessing.</p>
+<div class="toolbox"><div class="tool js"><b aria-hidden="true">JS</b><h3>JavaScript</h3><p>Flow board, Calculator, Money map, Focus ring, Habit streaks and Password maker.</p><span>6 projects, 397 lines of code</span></div><div class="tool py"><b aria-hidden="true">PY</b><h3>Python</h3><p>Typing trainer and Grade dashboard, with desktop windows.</p><span>2 projects, 178 lines of code</span></div><div class="tool jv"><b aria-hidden="true">JV</b><h3>Java</h3><p>Neon Snake and 2048, drawn with Swing.</p><span>2 projects, 250 lines of code</span></div></div></section>
+<section id="run"><h2>Run it yourself</h2><div class="runs"><article class="run"><h3>Web apps</h3><p>Open the file in any browser.</p><code>projects/board/index.html</code><button class="btn">Copy</button></article><article class="run"><h3>Python</h3><p>Python 3 with Tkinter.</p><code>python projects/typing/trainer.py</code><button class="btn">Copy</button></article><article class="run"><h3>Java</h3><p>JDK 17 or newer.</p><code>cd projects/snake; javac NeonSnake.java; java NeonSnake</code><button class="btn">Copy</button></article></div></section>
+<footer id="contact"><h2>Say hi</h2><a class="btn" href="mailto:himanshusahare010@gmail.com">himanshusahare010@gmail.com</a><button class="btn" id="copy">Copy email</button><p><a href="https://github.com/Crimson-o">GitHub</a> &nbsp; <a href="#top">Back to top</a></p></footer>
+<dialog><button class="btn close">Close</button><div class="card"></div></dialog>
+<dialog id="palette" aria-label="Search"><input placeholder="Jump to a project or section" aria-label="Search"><ul></ul></dialog>
+<script src="js/utils.js"></script>
+<script src="js/hero.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/arcade.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/polish.js"></script>
+<script src="js/sections.js"></script>
+</body>
+</html>
